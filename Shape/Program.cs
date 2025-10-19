@@ -1,0 +1,13 @@
+﻿namespace Shape
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            while (8 > 7)
+            {
+                Console.WriteLine("++++++++++++++++++++++++++++++++++++++");
+            }
+        }
+    }
+}
